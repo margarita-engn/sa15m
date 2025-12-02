@@ -1,0 +1,44 @@
+  body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            height: 100vh; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0;
+            font-size: 2.5em;
+            color: #d9534f; /* Un tono rosado para la florería */
+            text-align: center;
+        }
+        .contenedor {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .texto-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+            margin-bottom: 40px; /* Espacio entre secciones */
+        }
+        .texto-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        h2 {
+            font-size: 2em;
+            color: #5cb85c; /* Un tono verde */
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }

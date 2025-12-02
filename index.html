@@ -1,0 +1,57 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florería Pétalos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido a Florería Pétalos</h1>
+    </header>
+
+    <div class="contenedor">
+        <div class="texto-scroll">
+            <h2>Tipos de Flores y su Significado</h2>
+            <ul>
+                <li><strong>Rosas:</strong> Perfectas para aniversarios y declaraciones.</li>
+                <li><strong>Lirios:</strong>Para eventos formales.</li>
+                <li><strong>Girasoles:</strong>Un regalo lleno de energía positiva.</li>
+                <li><strong>Orquídeas:</strong>Para ocasiones muy especiales.</li>
+            </ul>
+        </div>
+        
+        <div class="texto-scroll">
+            <h2> Ocasiones para Regalar Flores</h2>
+            <ul>
+                <li><strong>Aniversarios:</strong> Expresa tu amor con un ramo de rosas rojas.</li>
+                <li><strong>Cumpleaños:</strong> Celebra con arreglos vibrantes y llenos de color.</li>
+                <li><strong>Agradecimiento:</strong> Un ramo de girasoles o flores variadas es perfecto para dar las gracias.</li>
+                <li><strong>Nacimientos:</strong> Da la bienvenida a una nueva vida con flores frescas y alegres.</li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    const textosAnimados = document.querySelectorAll(".texto-scroll");
+
+    function revelarTextos() {
+        const alturaVentana = window.innerHeight;
+
+        textosAnimados.forEach(texto => {
+            const rect = texto.getBoundingClientRect();
+            if (rect.top < alturaVentana - 100) {
+                texto.classList.add("visible");
+            }
+        });
+    }
+    window.addEventListener("scroll", revelarTextos);
+
+    revelarTextos(); 
+</script>
+
+</body>
+</html>
